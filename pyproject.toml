@@ -1,0 +1,23 @@
+[project]
+name = "pinn-sedimentation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ipykernel>=7.0.1",
+    "matplotlib>=3.10.7",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "scipy>=1.15.3",
+    "torch",
+]
+
+[tool.setuptools.packages.find]
+where = ["modules"]
+
+[tool.uv.workspace]
+members = ["new"]
+
+[tool.uv.pip]
+extra-index-url = ["https://download.pytorch.org/whl/cu121"]
